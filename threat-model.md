@@ -84,5 +84,5 @@ Disusun oleh: Arif
 
 ## 6\. Catatan belajar
 
-- Hal baru yang saya pelajari:  Penyerang bisa mendapatkan profil kita melalui media sosial
-- Yang masih membingungkan:
+- Hal baru yang saya pelajari:  Penyerang dapat mendapatkan profil kita di media sosial untuk mencari tahu kelemahan kita.
+- Yang masih membingungkan: -
