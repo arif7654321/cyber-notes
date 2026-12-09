@@ -32,12 +32,13 @@ Disusun oleh: Arif
 ## 3\. Daftar aset
 
 | Aset | Dampak (1-5) | Alasan |
-| Basis data dan rekening bank klien | 5 | Pencurian data finansial memicu penipuan langsung, tuntutan hukum, dan denda regulasi perlindungan data.|
-|Laporan pajak dan neraca keuangan | 5 | Kebocoran atau manipulasi dokumen merusak validitas pelaporan pajak klien dan menghancurkan kredibilitas firma.|
-| Server lokal	| 5 | Enkripsi ransomware pada server menghentikan seluruh akses file dan melumpuhkan layanan kantor secara total.|
-| Reputasi dan kepercayaan klien | 4 | Insiden kebocoran data mendorong klien memutus kontrak kerja sama dan menyulitkan mendapatkan klien baru.|
-| Sistem email kantor | 4 | Pembajakan akun email mengganggu komunikasi resmi dan mempermudah penyerang menipu klien dengan identitas staf.|
-| Komputer kerja staf | 3 | Infeksi pada satu perangkat menghambat produktivitas individu, tetapi operasional kantor tetap berjalan jika infeksi terisolasi.|
+| :---- | :---- | :---- |
+| Basis data dan rekening bank klien | 5 | Pencurian data finansial memicu penipuan langsung, tuntutan hukum, dan denda regulasi perlindungan data. |
+| Laporan pajak dan neraca keuangan | 5 | Kebocoran atau manipulasi dokumen merusak validitas pelaporan pajak klien dan menghancurkan kredibilitas firma. |
+| Server lokal	| 5 | Enkripsi ransomware pada server menghentikan seluruh akses file dan melumpuhkan layanan kantor secara total. |
+| Reputasi dan kepercayaan klien | 4 | Insiden kebocoran data mendorong klien memutus kontrak kerja sama dan menyulitkan mendapatkan klien baru. |
+| Sistem email kantor | 4 | Pembajakan akun email mengganggu komunikasi resmi dan mempermudah penyerang menipu klien dengan identitas staf. |
+| Komputer kerja staf | 3 | Infeksi pada satu perangkat menghambat produktivitas individu, tetapi operasional kantor tetap berjalan jika infeksi terisolasi. |
 
 ## 4\. Tabel risiko
 
