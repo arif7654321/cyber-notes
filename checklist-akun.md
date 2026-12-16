@@ -4,7 +4,7 @@ Tanggal: 16-12-2026
 Disusun oleh: arif
 
 
-## 1\. Checklist Akun
+## Checklist Akun
 
 | No | Layanan | Jenis MFA |
 | :---- | :---- | :---- |
