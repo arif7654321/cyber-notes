@@ -17,4 +17,4 @@ Disusun oleh: arif
 | 07.| Paypal | SMS OTP |
 | 08.| Tokopedia | Whatsapp OTP |
 | 09.| Shopee | Whatsapp OTP |
-| 10.| github | Google Authenticator ||
+| 10.| github | Google Authenticator |
