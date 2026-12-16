@@ -7,7 +7,7 @@ Disusun oleh: arif
 ## 1\. Checklist Akun
 
 | No | Layanan | Jenis MFA |
-| :.... | :.... | :.... |
+| :---- | :---- | :---- |
 | 01.| Ajaib | Email OTP |
 | 02.| OVO | Whatsapp OTP |
 | 03.| asndigital | Google Authenticator |
