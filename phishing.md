@@ -106,7 +106,7 @@ Hubungi kami di (021) 5550-1234 bila ada pertanyaan.
 Hormat kami, Tim Keuangan Vendor ABC
 ```
 
-**Keputusan saya: Sah
+**Keputusan saya: Sah**
 
 Alasan :
 1. Domain pada Header Email konsisten
